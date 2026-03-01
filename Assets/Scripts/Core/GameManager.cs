@@ -58,6 +58,16 @@ public class GameManager : MonoBehaviour
     }
 
     /// <summary>
+    /// Set gold to an exact value. Used by SaveManager on load to restore saved gold total.
+    /// Fires GoldChanged via the property setter.
+    /// </summary>
+    /// <param name="value">The gold value to set.</param>
+    public void SetGold(double value)
+    {
+        Gold = value;
+    }
+
+    /// <summary>
     /// Deduct gold for purchases. Fires GoldChanged (via property setter) but NOT GoldEarned,
     /// so no floating number popups appear on purchase.
     /// </summary>
