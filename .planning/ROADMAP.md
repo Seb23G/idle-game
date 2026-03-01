@@ -31,7 +31,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans:** 2 plans
 
 Plans:
-- [ ] 01-01-PLAN.md — Core systems (GameEvents, GameManager, NumberFormatter), click target with bounce, HUD controller
+- [x] 01-01-PLAN.md — Core systems (GameEvents, GameManager, NumberFormatter), click target with bounce, HUD controller
 - [ ] 01-02-PLAN.md — Floating number popup system (object-pooled), scene structure guidance document, human verification
 
 ### Phase 2: Generators and Persistence
@@ -72,6 +72,6 @@ Phases execute in numeric order: 1 -> 2 -> 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Click Loop | 0/2 | Planning complete | - |
+| 1. Click Loop | 1/2 | Executing | - |
 | 2. Generators and Persistence | 0/0 | Not started | - |
 | 3. Prestige and Offline Progress | 0/0 | Not started | - |

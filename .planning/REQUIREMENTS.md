@@ -9,10 +9,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Click Loop
 
-- [ ] **CLICK-01**: User can click a fantasy resource node to earn gold
-- [ ] **CLICK-02**: User sees gold total and gold/sec updating in real time
+- [x] **CLICK-01**: User can click a fantasy resource node to earn gold
+- [x] **CLICK-02**: User sees gold total and gold/sec updating in real time
 - [ ] **CLICK-03**: User sees floating number popup and visual feedback on each click
-- [ ] **CLICK-04**: Large numbers display in formatted notation (K, M, B, T, AA...)
+- [x] **CLICK-04**: Large numbers display in formatted notation (K, M, B, T, AA...)
 
 ### Generators
 
@@ -93,10 +93,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| CLICK-01 | Phase 1 | Pending |
-| CLICK-02 | Phase 1 | Pending |
+| CLICK-01 | Phase 1 | Complete |
+| CLICK-02 | Phase 1 | Complete |
 | CLICK-03 | Phase 1 | Pending |
-| CLICK-04 | Phase 1 | Pending |
+| CLICK-04 | Phase 1 | Complete |
 | GEN-01 | Phase 2 | Pending |
 | GEN-02 | Phase 2 | Pending |
 | GEN-03 | Phase 2 | Pending |
