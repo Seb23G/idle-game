@@ -28,11 +28,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Each click produces a floating number popup with visual feedback (scale animation, particle burst)
   4. Gold displays in formatted notation (K, M, B, T, AA...) once values grow large enough
   5. Scene structure guidance document exists so the user can build the scene with correct hierarchy, object names, and component assignments
-**Plans**: TBD
+**Plans:** 2 plans
 
 Plans:
-- [ ] 01-01: TBD
-- [ ] 01-02: TBD
+- [ ] 01-01-PLAN.md — Core systems (GameEvents, GameManager, NumberFormatter), click target with bounce, HUD controller
+- [ ] 01-02-PLAN.md — Floating number popup system (object-pooled), scene structure guidance document, human verification
 
 ### Phase 2: Generators and Persistence
 **Goal**: Player can buy generators that produce gold automatically, see them in a side panel, save/load game state, and play on both desktop and mobile
@@ -72,6 +72,6 @@ Phases execute in numeric order: 1 -> 2 -> 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Click Loop | 0/0 | Not started | - |
+| 1. Click Loop | 0/2 | Planning complete | - |
 | 2. Generators and Persistence | 0/0 | Not started | - |
 | 3. Prestige and Offline Progress | 0/0 | Not started | - |
