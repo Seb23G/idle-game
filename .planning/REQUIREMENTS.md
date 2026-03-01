@@ -16,9 +16,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Generators
 
-- [ ] **GEN-01**: User can purchase fantasy-themed generators that produce gold per second
-- [ ] **GEN-02**: Generator costs scale exponentially with each purchase (1.15x multiplier)
-- [ ] **GEN-03**: User can view 8-12 generator types with escalating cost and output
+- [x] **GEN-01**: User can purchase fantasy-themed generators that produce gold per second
+- [x] **GEN-02**: Generator costs scale exponentially with each purchase (1.15x multiplier)
+- [x] **GEN-03**: User can view 8-12 generator types with escalating cost and output
 - [ ] **GEN-04**: Generator list shows name, cost, owned count, and production rate
 
 ### Prestige
@@ -97,9 +97,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 | CLICK-02 | Phase 1 | Complete |
 | CLICK-03 | Phase 1 | Complete |
 | CLICK-04 | Phase 1 | Complete |
-| GEN-01 | Phase 2 | Pending |
-| GEN-02 | Phase 2 | Pending |
-| GEN-03 | Phase 2 | Pending |
+| GEN-01 | Phase 2 | Complete |
+| GEN-02 | Phase 2 | Complete |
+| GEN-03 | Phase 2 | Complete |
 | GEN-04 | Phase 2 | Pending |
 | PRES-01 | Phase 3 | Pending |
 | PRES-02 | Phase 3 | Pending |

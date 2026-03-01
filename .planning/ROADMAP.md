@@ -47,9 +47,9 @@ Plans:
 **Plans**: TBD
 
 Plans:
-- [ ] 02-01: TBD
-- [ ] 02-02: TBD
-- [ ] 02-03: TBD
+- [x] 02-01-PLAN.md -- Generator backend: GeneratorData SO, GeneratorManager, SpendGold, passive income tick
+- [ ] 02-02-PLAN.md -- TBD
+- [ ] 02-03-PLAN.md -- TBD
 
 ### Phase 3: Prestige and Offline Progress
 **Goal**: Player can prestige for permanent multipliers and receive offline earnings when returning to the game
@@ -73,5 +73,5 @@ Phases execute in numeric order: 1 -> 2 -> 3
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Click Loop | 2/2 | Complete | 2026-03-01 |
-| 2. Generators and Persistence | 0/0 | Not started | - |
+| 2. Generators and Persistence | 1/3 | In progress | - |
 | 3. Prestige and Offline Progress | 0/0 | Not started | - |
