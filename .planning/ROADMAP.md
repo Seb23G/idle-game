@@ -48,7 +48,7 @@ Plans:
 
 Plans:
 - [x] 02-01-PLAN.md -- Generator backend: GeneratorData SO, GeneratorManager, SpendGold, passive income tick
-- [ ] 02-02-PLAN.md -- TBD
+- [x] 02-02-PLAN.md -- Save/load system: SaveData, SaveManager (atomic writes, auto-save), SaveIndicator, SettingsMenu
 - [ ] 02-03-PLAN.md -- TBD
 
 ### Phase 3: Prestige and Offline Progress
@@ -73,5 +73,5 @@ Phases execute in numeric order: 1 -> 2 -> 3
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Click Loop | 2/2 | Complete | 2026-03-01 |
-| 2. Generators and Persistence | 1/3 | In progress | - |
+| 2. Generators and Persistence | 2/3 | In progress | - |
 | 3. Prestige and Offline Progress | 0/0 | Not started | - |

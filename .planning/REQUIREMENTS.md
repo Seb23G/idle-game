@@ -29,10 +29,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Persistence
 
-- [ ] **SAVE-01**: Game auto-saves to JSON file every 30-60 seconds
-- [ ] **SAVE-02**: User can manually save and load game state
-- [ ] **SAVE-03**: Save captures all state: gold, generators, prestige currency, timestamps
-- [ ] **SAVE-04**: Save system uses atomic writes to prevent corruption
+- [x] **SAVE-01**: Game auto-saves to JSON file every 30-60 seconds
+- [x] **SAVE-02**: User can manually save and load game state
+- [x] **SAVE-03**: Save captures all state: gold, generators, prestige currency, timestamps
+- [x] **SAVE-04**: Save system uses atomic writes to prevent corruption
 
 ### Offline
 
@@ -104,10 +104,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | PRES-01 | Phase 3 | Pending |
 | PRES-02 | Phase 3 | Pending |
 | PRES-03 | Phase 3 | Pending |
-| SAVE-01 | Phase 2 | Pending |
-| SAVE-02 | Phase 2 | Pending |
-| SAVE-03 | Phase 2 | Pending |
-| SAVE-04 | Phase 2 | Pending |
+| SAVE-01 | Phase 2 | Complete |
+| SAVE-02 | Phase 2 | Complete |
+| SAVE-03 | Phase 2 | Complete |
+| SAVE-04 | Phase 2 | Complete |
 | OFFL-01 | Phase 3 | Pending |
 | OFFL-02 | Phase 3 | Pending |
 | OFFL-03 | Phase 3 | Pending |
