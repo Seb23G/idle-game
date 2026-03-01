@@ -9,29 +9,29 @@ See: .planning/PROJECT.md (updated 2026-03-01)
 
 ## Current Position
 
-Phase: 1 of 3 (Click Loop)
-Plan: 1 of 2 in current phase
-Status: Executing
-Last activity: 2026-03-01 -- Completed 01-01-PLAN.md (Core Click Loop)
+Phase: 1 of 3 (Click Loop) -- COMPLETE
+Plan: 2 of 2 in current phase (all plans complete)
+Status: Phase Complete
+Last activity: 2026-03-01 -- Completed 01-02-PLAN.md (Floating Numbers + Scene Structure)
 
-Progress: [█░░░░░░░░░] 10%
+Progress: [███░░░░░░░] 30%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
-- Average duration: 2min
-- Total execution time: 0.03 hours
+- Total plans completed: 2
+- Average duration: 3.5min
+- Total execution time: 0.12 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-click-loop | 1 | 2min | 2min |
+| 01-click-loop | 2 | 7min | 3.5min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (2min)
-- Trend: Starting
+- Last 5 plans: 01-01 (2min), 01-02 (5min)
+- Trend: Consistent
 
 *Updated after each plan completion*
 
@@ -48,6 +48,9 @@ Recent decisions affecting current work:
 - [01-01]: Used double for gold storage to avoid Phase 2 refactor when generators produce fractional rates
 - [01-01]: Static event bus over ScriptableObject event channels for simplicity in code-only project
 - [01-01]: AnimationCurve bounce keyframes (0,1), (0.3,0.85), (0.7,1.08), (1,1) for squish-overshoot-settle feel
+- [01-02]: Object pool max 30 for floating numbers to avoid GC during rapid clicking
+- [01-02]: Separate Screen Space Overlay canvas (sort order 1) for floating numbers above HUD (sort order 0)
+- [01-02]: Random spread offset (40px) on popup spawn to prevent stacking
 
 ### Pending Todos
 
@@ -62,5 +65,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-03-01
-Stopped at: Completed 01-01-PLAN.md
+Stopped at: Completed 01-02-PLAN.md (Phase 1 complete)
 Resume file: None

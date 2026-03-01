@@ -12,7 +12,7 @@ Deliver a complete idle/clicker game in three phases: first make clicking work a
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Click Loop** - Clicking a resource node earns gold with visual feedback and formatted numbers
+- [x] **Phase 1: Click Loop** - Clicking a resource node earns gold with visual feedback and formatted numbers
 - [ ] **Phase 2: Generators and Persistence** - Purchasable generators produce idle income, side panel UI, save/load system, responsive layout
 - [ ] **Phase 3: Prestige and Offline Progress** - Prestige/rebirth system with permanent multipliers, offline earnings on return
 
@@ -32,7 +32,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 Plans:
 - [x] 01-01-PLAN.md — Core systems (GameEvents, GameManager, NumberFormatter), click target with bounce, HUD controller
-- [ ] 01-02-PLAN.md — Floating number popup system (object-pooled), scene structure guidance document, human verification
+- [x] 01-02-PLAN.md — Floating number popup system (object-pooled), scene structure guidance document, human verification
 
 ### Phase 2: Generators and Persistence
 **Goal**: Player can buy generators that produce gold automatically, see them in a side panel, save/load game state, and play on both desktop and mobile
@@ -72,6 +72,6 @@ Phases execute in numeric order: 1 -> 2 -> 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Click Loop | 1/2 | Executing | - |
+| 1. Click Loop | 2/2 | Complete | 2026-03-01 |
 | 2. Generators and Persistence | 0/0 | Not started | - |
 | 3. Prestige and Offline Progress | 0/0 | Not started | - |

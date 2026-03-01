@@ -11,7 +11,7 @@ Requirements for initial release. Each maps to roadmap phases.
 
 - [x] **CLICK-01**: User can click a fantasy resource node to earn gold
 - [x] **CLICK-02**: User sees gold total and gold/sec updating in real time
-- [ ] **CLICK-03**: User sees floating number popup and visual feedback on each click
+- [x] **CLICK-03**: User sees floating number popup and visual feedback on each click
 - [x] **CLICK-04**: Large numbers display in formatted notation (K, M, B, T, AA...)
 
 ### Generators
@@ -45,7 +45,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **UI-01**: Side panel displays purchasable generators in a scrollable list
 - [ ] **UI-02**: Unaffordable items are visually grayed out
 - [ ] **UI-03**: UI works on both desktop (mouse) and mobile (touch)
-- [ ] **UI-04**: Scene structure guidance provided for user to build scenes
+- [x] **UI-04**: Scene structure guidance provided for user to build scenes
 
 ## v2 Requirements
 
@@ -95,7 +95,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 |-------------|-------|--------|
 | CLICK-01 | Phase 1 | Complete |
 | CLICK-02 | Phase 1 | Complete |
-| CLICK-03 | Phase 1 | Pending |
+| CLICK-03 | Phase 1 | Complete |
 | CLICK-04 | Phase 1 | Complete |
 | GEN-01 | Phase 2 | Pending |
 | GEN-02 | Phase 2 | Pending |
@@ -114,7 +114,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 | UI-01 | Phase 2 | Pending |
 | UI-02 | Phase 2 | Pending |
 | UI-03 | Phase 2 | Pending |
-| UI-04 | Phase 1 | Pending |
+| UI-04 | Phase 1 | Complete |
 
 **Coverage:**
 - v1 requirements: 22 total
