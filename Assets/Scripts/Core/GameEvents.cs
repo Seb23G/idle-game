@@ -21,4 +21,12 @@ public static class GameEvents
     {
         OnGoldEarned?.Invoke(amount, worldPos);
     }
+
+    /// <summary>Fired when a generator is purchased. Passes (generatorIndex, newOwnedCount).</summary>
+    public static event System.Action<int, int> OnGeneratorPurchased;
+
+    public static void GeneratorPurchased(int index, int owned)
+    {
+        OnGeneratorPurchased?.Invoke(index, owned);
+    }
 }

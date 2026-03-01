@@ -56,4 +56,22 @@ public class GameManager : MonoBehaviour
         Gold += amount;
         GameEvents.GoldEarned(amount, worldPos);
     }
+
+    /// <summary>
+    /// Deduct gold for purchases. Fires GoldChanged (via property setter) but NOT GoldEarned,
+    /// so no floating number popups appear on purchase.
+    /// </summary>
+    /// <param name="amount">Amount of gold to spend.</param>
+    public void SpendGold(double amount)
+    {
+        Gold -= amount;
+    }
+
+    private void Update()
+    {
+        if (GoldPerSecond > 0)
+        {
+            Gold += GoldPerSecond * Time.deltaTime;
+        }
+    }
 }
